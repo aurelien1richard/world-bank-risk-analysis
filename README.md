@@ -1,8 +1,8 @@
-\# World Bank Loan Risk Analysis
+# World Bank Loan Risk Analysis
 
 
 
-\## Problem
+## Problem
 
 Can we predict whether a country will repay its debt?
 
@@ -12,69 +12,46 @@ This project analyzes World Bank (IBRD) loan data to identify countries at risk 
 
 
 
-\---
+---
 
 
 
-\## Dataset
+## Dataset
 
 World Bank - IBRD Statement of Loans and Guarantees
 
 
 
-\---
+---
 
 
 
-\## Methods
+## Methods
 
+- Data cleaning and preprocessing
+- Feature engineering (Loan Age, Time Ratio, Repayment Gap)
+- Principal Component Analysis (PCA)
+- Clustering (K-Means)
+- Supervised learning:
+  - Decision Tree
+  - Random Forest
+  - KNN
 
+## Results
 
-\- Data cleaning and preprocessing
-
-\- Feature engineering (Loan Age, Time Ratio, Repayment Gap)
-
-\- Principal Component Analysis (PCA)
-
-\- Clustering (K-Means)
-
-\- Supervised learning:
-
-&#x20; - Decision Tree
-
-&#x20; - Random Forest
-
-&#x20; - KNN
-
-
-
-\---
-
-
-
-\## Results
-
-
-
-\- AUC ≈ 0.87
-
-\- Random Forest performs best
-
-\- Key predictive variables:
-
-&#x20; - Average Loan Age
-
-&#x20; - Disbursed Amount
-
-&#x20; - Number of Loans
-
+- AUC ≈ 0.87
+- Random Forest performs best
+- Key predictive variables:
+  - Average Loan Age
+  - Disbursed Amount
+  - Number of Loans
 
 
 \---
 
 
 
-\## Key Insight
+## Key Insight
 
 
 
@@ -82,33 +59,33 @@ Simple macro-level features already provide strong predictive power for credit r
 
 
 
-\---
+---
 
 
 
-\## Tech Stack
+## Tech Stack
 
 
 
-\- Python
+- Python
 
-\- pandas / numpy
+- pandas / numpy
 
-\- scikit-learn
+- scikit-learn
 
-\- matplotlib / seaborn
-
-
+- matplotlib / seaborn
 
 
 
-\---
+
+
+---
 
 ## Visualizations
 
-![Clusters](images/Cluester des pays.png)
-![ROC Curve](images/Courbe roc.png)
-![Top borrowers](images/top10 pays emprunteurs.png)
+![Clusters](Images/Cluester%20des%20pays.png)
+![ROC Curve](Images/Courbe%20roc.png)
+![Top borrowers](Images/top10%20pays%20emprunteurs.png)
 
 \## How to run
 
